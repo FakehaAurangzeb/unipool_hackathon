@@ -1,36 +1,15 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+ UniPool
 
-## Getting Started
+Share rides. Save money. Meet students.
 
-First, run the development server:
+ Why I Built This
+Getting to university every day can be expensive and inconvenient, while many students drive to campus alone with empty seats. I built "UniPool" during a hackathon to create an easy way for students to share rides, split travel costs, and connect with classmates heading the same way.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+What UniPool Is For
+UniPool connects university students who need a lift with students who are driving to campus. Users can:
+Find a ride: Browse available rides that match their route and class schedule.
+Offer a ride: Post open seats in seconds for other students to join.
+Manage trips: Keep track of offered and booked rides through a simple dashboard.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Sign up if you are new to Unipool or login, offer your fare or choose a ride at your convenience.  
